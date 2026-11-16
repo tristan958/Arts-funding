@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-09",
+  "last_updated": "2026-11-16",
   "sources": [
     {
       "name": "National Arts Council (NAC)",
@@ -172,6 +172,18 @@
     {
       "name": "Spier Light Art",
       "url": "https://spierlightart.co.za/"
+    },
+    {
+      "name": "Sony Future Filmmaker Awards",
+      "url": "https://www.sonyfuturefilmmakerawards.com/"
+    },
+    {
+      "name": "Frankfurt LAB / KfW Stiftung (Frankfurt Moves!)",
+      "url": "https://frankfurt-lab.de/en/frankfurt-moves-stipend-for-international-performing-artists/"
+    },
+    {
+      "name": "African-European Museum Partnership (NEMO)",
+      "url": "https://www.ne-mo.org/"
     }
   ],
   "opportunities": [
@@ -1450,6 +1462,122 @@
       "how_to_apply": "Submit a poetry manuscript (min. 50 pages, name omitted for anonymous reading) electronically via Submittable at africanpoetrybookfund.submittable.com by 1 December 2026. No entry fee; hard copies are not accepted.",
       "url": "https://africanpoetrybf.brown.edu/contest-prizes/",
       "date_added": "2026-11-02"
+    },
+    {
+      "id": "sony-future-filmmaker-awards-2027",
+      "title": "Sony Future Filmmaker Awards 2027",
+      "funder": "Sony",
+      "type": "award",
+      "status": "open",
+      "deadline": "2026-12-15",
+      "amount": "Up to US$5,000 cash + Sony digital imaging equipment + Meta VR device per category winner; shortlisted artists flown to Los Angeles",
+      "description": "Free-to-enter international short-film competition across six categories — Fiction, Non-Fiction, Animation, Immersive (3D / 180° / 360°, supported by Meta), Student and Future Format (9:16 vertical). Open to filmmakers worldwide, including South Africa and the rest of Africa, amateur and professional (under-18s with guardian consent). Category winners receive a US$5,000 cash prize, Sony digital imaging equipment and a Meta VR device; shortlisted filmmakers are flown to Sony Pictures Studios in Los Angeles for an awards ceremony and industry programme. Films must have been completed between 1 January 2025 and 15 December 2026. The 2027 edition is open, closing 15 December 2026.",
+      "eligibility": "Filmmakers worldwide (incl. South Africa / Africa), amateur or professional; under-18s may enter with guardian consent. The Student category is limited to current film-course students or 2026 graduates.",
+      "focus_areas": [
+        "Short film",
+        "Immersive / XR",
+        "International competition"
+      ],
+      "disciplines": [
+        "film-screen",
+        "new-media-digital"
+      ],
+      "purpose": [
+        "award",
+        "production"
+      ],
+      "eligibility_type": [
+        "individual"
+      ],
+      "org_focus": false,
+      "tags": [
+        "documentary",
+        "immersive-xr",
+        "international-exchange"
+      ],
+      "audiences": [],
+      "region": "international",
+      "how_to_apply": "Enter for free via https://www.sonyfuturefilmmakerawards.com/competition/enter by 15 December 2026 (07:00 CST).",
+      "url": "https://www.sonyfuturefilmmakerawards.com/",
+      "date_added": "2026-11-16"
+    },
+    {
+      "id": "frankfurt-moves-residency-2027",
+      "title": "Frankfurt Moves! Residency 2027 for Emerging Performing Artists",
+      "funder": "KfW Stiftung / Frankfurt LAB",
+      "type": "residency",
+      "status": "open",
+      "deadline": "2026-12-07",
+      "amount": "€2,750 stipend + return travel + 4 weeks' accommodation + up to €800 production support",
+      "description": "A hybrid residency for professional emerging performing artists trained in Africa, Asia, Latin America or the WANA region (South African artists eligible). It comprises four weeks in Frankfurt am Main (26 July–22 August 2027) followed by a month of research in the artist's country of residence or remotely (23 August–19 September 2027). Provides a €2,750 gross stipend per person, round-trip travel and four weeks' accommodation for 1–2 people, up to €800 for artistic work, plus rehearsal space, professional documentation, a work-in-progress presentation and dramaturgical/technical support. Solo artists or teams of up to two may apply.",
+      "eligibility": "Professional emerging performing artists (solo or teams of two) trained in Africa, Asia, Latin America or the WANA region; priority to those living and working in these regions.",
+      "focus_areas": [
+        "Performing arts residency",
+        "Germany",
+        "Global South exchange"
+      ],
+      "disciplines": [
+        "performing-arts",
+        "interdisciplinary"
+      ],
+      "purpose": [
+        "residency",
+        "mobility",
+        "research"
+      ],
+      "eligibility_type": [
+        "individual",
+        "collective"
+      ],
+      "org_focus": false,
+      "tags": [
+        "international-exchange"
+      ],
+      "audiences": [],
+      "region": "international",
+      "how_to_apply": "Apply via Frankfurt LAB at https://frankfurt-lab.de/en/frankfurt-moves-stipend-for-international-performing-artists/ by 7 December 2026.",
+      "url": "https://frankfurt-lab.de/en/frankfurt-moves-stipend-for-international-performing-artists/",
+      "date_added": "2026-11-16"
+    },
+    {
+      "id": "aemp-museum-partnership-2026",
+      "title": "African-European Museum Partnership – Exhibitions & Public Engagement Grants",
+      "funder": "African-European Museum Partnership (AEMP) / NEMO",
+      "type": "grant",
+      "status": "open",
+      "deadline": "2026-12-04",
+      "amount": "Exhibitions grants €20,000–€80,000; public engagement grants (amount varies)",
+      "description": "Grants for partnerships of at least two organisations, including at least one museum or heritage institution based in Sub-Saharan Africa (South African institutions eligible). Two strands: Innovative and Sustainable Exhibitions Grants (€20,000–€80,000 for pilot exhibition projects of up to 24 months) and Mediation and Public Engagement Grants (museum mediation, cultural education and public engagement, with attention to young people, women, local communities and diaspora audiences). Partnerships made up solely of European organisations are not eligible. The current call is open, closing 4 December 2026.",
+      "eligibility": "Partnerships of 2+ organisations with at least one museum or heritage institution based in Sub-Saharan Africa (incl. South Africa); civil society organisations, universities and schools may join as associated partners.",
+      "focus_areas": [
+        "Museums & heritage",
+        "Exhibitions",
+        "Public engagement",
+        "Africa–Europe partnership"
+      ],
+      "disciplines": [
+        "heritage",
+        "visual-art",
+        "all-disciplines"
+      ],
+      "purpose": [
+        "project",
+        "production"
+      ],
+      "eligibility_type": [
+        "organisation"
+      ],
+      "org_focus": true,
+      "tags": [
+        "organisational-development",
+        "international-exchange",
+        "community"
+      ],
+      "audiences": [],
+      "region": "africa",
+      "how_to_apply": "Apply via NEMO's call page at https://www.ne-mo.org/news-events/article/call-for-applications-african-european-museum-partnership-funding-for-exhibitions-and-public-engagement-initiatives/ by 4 December 2026.",
+      "url": "https://www.ne-mo.org/news-events/article/call-for-applications-african-european-museum-partnership-funding-for-exhibitions-and-public-engagement-initiatives/",
+      "date_added": "2026-11-16"
     }
   ]
 }
