@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-16",
+  "last_updated": "2026-11-23",
   "sources": [
     {
       "name": "National Arts Council (NAC)",
@@ -1391,47 +1391,6 @@
       "date_added": "2026-06-28"
     },
     {
-      "id": "hopper-prize-fall-2026",
-      "title": "The Hopper Prize – Artist Grants (Fall 2026)",
-      "funder": "The Hopper Prize",
-      "type": "award",
-      "status": "open",
-      "deadline": "2026-11-17",
-      "amount": "6 grants totalling US$13,000 (2 × US$4,500; 4 × US$1,000)",
-      "description": "Twice-yearly unrestricted cash grants for artists working in any media, awarded by The Hopper Prize. The Fall 2026 round awards six grants — two of US$4,500 and four of US$1,000 — with 30 additional artists shortlisted for exposure via the Journal and Instagram. Open to artists worldwide (past recipients include South African artist Lebohang Kganye); submissions are reviewed anonymously by guest jurors. A US$40 submission fee applies. Winners announced 26 February 2027.",
-      "eligibility": "All artists aged 18 and older working in any media, anywhere in the world (South African and African artists eligible)",
-      "focus_areas": [
-        "Unrestricted artist grants",
-        "All media",
-        "International"
-      ],
-      "disciplines": [
-        "visual-art",
-        "new-media-digital",
-        "interdisciplinary"
-      ],
-      "purpose": [
-        "award",
-        "production"
-      ],
-      "eligibility_type": [
-        "individual"
-      ],
-      "org_focus": false,
-      "tags": [
-        "experimental",
-        "photography",
-        "international-exchange"
-      ],
-      "audiences": [
-        "vansa"
-      ],
-      "region": "international",
-      "how_to_apply": "Submit up to 10 images or videos via hopperprize.org (US$40 fee) by 17 November 2026 (11:59pm PST).",
-      "url": "https://hopperprize.org/",
-      "date_added": "2026-11-02"
-    },
-    {
       "id": "sillerman-first-book-prize-african-poets",
       "title": "Sillerman First Book Prize for African Poets",
       "funder": "African Poetry Book Fund",
@@ -1578,6 +1537,82 @@
       "how_to_apply": "Apply via NEMO's call page at https://www.ne-mo.org/news-events/article/call-for-applications-african-european-museum-partnership-funding-for-exhibitions-and-public-engagement-initiatives/ by 4 December 2026.",
       "url": "https://www.ne-mo.org/news-events/article/call-for-applications-african-european-museum-partnership-funding-for-exhibitions-and-public-engagement-initiatives/",
       "date_added": "2026-11-16"
+    },
+    {
+      "id": "alternativa-film-festival-2027",
+      "title": "Alternativa Film Festival 2027 – Open Call (expanded to Africa)",
+      "funder": "Alternativa Film Festival",
+      "type": "award",
+      "status": "open",
+      "deadline": "2027-03-01",
+      "amount": "US$120,000 total prize fund (incl. a US$20,000 Focus Award and two US$10,000 Short Film Awards reserved for African filmmakers)",
+      "description": "A free-to-enter international film competition that, for its 2027 edition, has expanded to Africa. Feature films (fiction, documentary, animation and hybrid) are open to directors from Africa, Asia and Latin America, while the short-film categories are open exclusively to African filmmakers. A US$120,000 prize fund is shared across six awards, three of which (the US$20,000 Focus Award and two US$10,000 Short Film Awards) are reserved for African filmmakers. The open call runs 29 October 2026 to 1 March 2027; films must have been completed after 1 January 2026. The host country and dates of the late-2027 festival are still to be announced.",
+      "eligibility": "Feature-film directors from Africa, Asia and Latin America; short-film categories open exclusively to African filmmakers (South African filmmakers eligible — confirm the qualifying-country list in the official rules). Fiction, documentary, animation and hybrid films completed after 1 January 2026.",
+      "focus_areas": [
+        "Short & feature film",
+        "Global South / African cinema",
+        "International competition"
+      ],
+      "disciplines": [
+        "film-screen"
+      ],
+      "purpose": [
+        "award",
+        "production"
+      ],
+      "eligibility_type": [
+        "individual"
+      ],
+      "org_focus": false,
+      "tags": [
+        "documentary",
+        "international-exchange"
+      ],
+      "audiences": [],
+      "region": "international",
+      "how_to_apply": "Submit for free via the Alternativa open call at https://alternativa.film/festival/open-call (submissions also handled via FilmFreeway). Deadline 1 March 2027.",
+      "url": "https://alternativa.film/festival/open-call",
+      "date_added": "2026-11-23"
+    },
+    {
+      "id": "natgeo-human-thread-2026",
+      "title": "National Geographic Society – The Human Thread Storytelling Grant",
+      "funder": "National Geographic Society",
+      "type": "grant",
+      "status": "open",
+      "deadline": "2026-12-01",
+      "amount": "Storytelling project grant (reported up to ~US$100,000 per RFP; funding level varies)",
+      "description": "A storytelling grant from the National Geographic Society, supported by Lilly Endowment Inc., for projects that illuminate the broad spectrum of the human experience — work by filmmakers, photographers, writers and cultural storytellers. Applications are open on the NGS Funding Portal from 1 October to 1 December 2026. Open to applicants aged 18 and older worldwide (South African and African storytellers eligible); a portfolio of prior work is required and applications are in English, with project start dates at least six months after the deadline.",
+      "eligibility": "Storytellers — filmmakers, photographers, writers and audio/multimedia makers — aged 18+, worldwide including South Africa/Africa. Portfolio of prior media work required; priority to applicants with lived experience of or established relationships in the communities documented.",
+      "focus_areas": [
+        "Storytelling",
+        "Film & photography",
+        "Cultural documentation"
+      ],
+      "disciplines": [
+        "film-screen",
+        "new-media-digital",
+        "visual-art"
+      ],
+      "purpose": [
+        "project",
+        "production",
+        "research"
+      ],
+      "eligibility_type": [
+        "individual"
+      ],
+      "org_focus": false,
+      "tags": [
+        "documentary",
+        "narrative-change",
+        "photography"
+      ],
+      "audiences": [],
+      "region": "international",
+      "how_to_apply": "Apply via the National Geographic Society Funding Portal by 1 December 2026: https://funding.nationalgeographic.org/s/fundingopportunity/119Hr000000CohcIAC/rfp-the-human-thread",
+      "url": "https://funding.nationalgeographic.org/s/fundingopportunity/119Hr000000CohcIAC/rfp-the-human-thread",
+      "date_added": "2026-11-23"
     }
   ]
 }
