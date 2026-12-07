@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-07",
   "sources": [
     {
       "name": "National Arts Council (NAC)",
@@ -1391,38 +1391,6 @@
       "date_added": "2026-06-28"
     },
     {
-      "id": "sillerman-first-book-prize-african-poets",
-      "title": "Sillerman First Book Prize for African Poets",
-      "funder": "African Poetry Book Fund",
-      "type": "award",
-      "status": "open",
-      "deadline": "2026-12-01",
-      "amount": "US$1,000 + book publication (University of Nebraska Press)",
-      "description": "An annual prize awarded by the African Poetry Book Fund (Brown University / University of Nebraska) for a first full-length poetry manuscript by an African poet who has not yet published a poetry collection. The winner receives US$1,000 and publication through the University of Nebraska Press. Poems must be in English (translations accepted, with part of the prize going to the translator); manuscripts should be at least 50 pages and are read anonymously. No entry fee. The current cycle is open from 15 September through 1 December 2026, with the winner announced in summer 2027.",
-      "eligibility": "African writers who have not published a full-length poetry collection — anyone born in Africa, a national or resident of an African country, or with African parents (South Africans eligible). Current Brown/Nebraska faculty, students and staff and University of Nebraska Press employees are ineligible.",
-      "focus_areas": [
-        "Poetry / literature",
-        "First-book prize",
-        "Emerging African poets"
-      ],
-      "disciplines": [
-        "literature"
-      ],
-      "purpose": [
-        "award"
-      ],
-      "eligibility_type": [
-        "individual"
-      ],
-      "org_focus": false,
-      "tags": [],
-      "audiences": [],
-      "region": "africa",
-      "how_to_apply": "Submit a poetry manuscript (min. 50 pages, name omitted for anonymous reading) electronically via Submittable at africanpoetrybookfund.submittable.com by 1 December 2026. No entry fee; hard copies are not accepted.",
-      "url": "https://africanpoetrybf.brown.edu/contest-prizes/",
-      "date_added": "2026-11-02"
-    },
-    {
       "id": "sony-future-filmmaker-awards-2027",
       "title": "Sony Future Filmmaker Awards 2027",
       "funder": "Sony",
@@ -1499,46 +1467,6 @@
       "date_added": "2026-11-16"
     },
     {
-      "id": "aemp-museum-partnership-2026",
-      "title": "African-European Museum Partnership – Exhibitions & Public Engagement Grants",
-      "funder": "African-European Museum Partnership (AEMP) / NEMO",
-      "type": "grant",
-      "status": "open",
-      "deadline": "2026-12-04",
-      "amount": "Exhibitions grants €20,000–€80,000; public engagement grants (amount varies)",
-      "description": "Grants for partnerships of at least two organisations, including at least one museum or heritage institution based in Sub-Saharan Africa (South African institutions eligible). Two strands: Innovative and Sustainable Exhibitions Grants (€20,000–€80,000 for pilot exhibition projects of up to 24 months) and Mediation and Public Engagement Grants (museum mediation, cultural education and public engagement, with attention to young people, women, local communities and diaspora audiences). Partnerships made up solely of European organisations are not eligible. The current call is open, closing 4 December 2026.",
-      "eligibility": "Partnerships of 2+ organisations with at least one museum or heritage institution based in Sub-Saharan Africa (incl. South Africa); civil society organisations, universities and schools may join as associated partners.",
-      "focus_areas": [
-        "Museums & heritage",
-        "Exhibitions",
-        "Public engagement",
-        "Africa–Europe partnership"
-      ],
-      "disciplines": [
-        "heritage",
-        "visual-art",
-        "all-disciplines"
-      ],
-      "purpose": [
-        "project",
-        "production"
-      ],
-      "eligibility_type": [
-        "organisation"
-      ],
-      "org_focus": true,
-      "tags": [
-        "organisational-development",
-        "international-exchange",
-        "community"
-      ],
-      "audiences": [],
-      "region": "africa",
-      "how_to_apply": "Apply via NEMO's call page at https://www.ne-mo.org/news-events/article/call-for-applications-african-european-museum-partnership-funding-for-exhibitions-and-public-engagement-initiatives/ by 4 December 2026.",
-      "url": "https://www.ne-mo.org/news-events/article/call-for-applications-african-european-museum-partnership-funding-for-exhibitions-and-public-engagement-initiatives/",
-      "date_added": "2026-11-16"
-    },
-    {
       "id": "alternativa-film-festival-2027",
       "title": "Alternativa Film Festival 2027 – Open Call (expanded to Africa)",
       "funder": "Alternativa Film Festival",
@@ -1575,44 +1503,86 @@
       "date_added": "2026-11-23"
     },
     {
-      "id": "natgeo-human-thread-2026",
-      "title": "National Geographic Society – The Human Thread Storytelling Grant",
-      "funder": "National Geographic Society",
-      "type": "grant",
+      "id": "world-press-photo-contest-2027",
+      "title": "World Press Photo Contest 2027",
+      "funder": "World Press Photo Foundation",
+      "type": "award",
       "status": "open",
-      "deadline": "2026-12-01",
-      "amount": "Storytelling project grant (reported up to ~US$100,000 per RFP; funding level varies)",
-      "description": "A storytelling grant from the National Geographic Society, supported by Lilly Endowment Inc., for projects that illuminate the broad spectrum of the human experience — work by filmmakers, photographers, writers and cultural storytellers. Applications are open on the NGS Funding Portal from 1 October to 1 December 2026. Open to applicants aged 18 and older worldwide (South African and African storytellers eligible); a portfolio of prior work is required and applications are in English, with project start dates at least six months after the deadline.",
-      "eligibility": "Storytellers — filmmakers, photographers, writers and audio/multimedia makers — aged 18+, worldwide including South Africa/Africa. Portfolio of prior media work required; priority to applicants with lived experience of or established relationships in the communities documented.",
+      "deadline": "2027-01-13",
+      "amount": "Free to enter; regional and global winner prizes (up to ~€11,000) plus equipment",
+      "description": "The world's leading annual contest for photojournalism and documentary photography. The 2027 edition is open for entries worldwide (including South Africa and the rest of Africa), free of charge, and judged across global regions — with new Nature and Sports awards added for 2027 alongside the Singles, Stories and Long-Term Projects formats. Entries opened on 1 December 2026 and close 13 January 2027 (13:00 CET); winners are announced 8 April 2027.",
+      "eligibility": "Professional photographers worldwide working in journalism and/or documentary photography (South African and African photographers eligible). Images must have been made in the qualifying period set out in the official entry rules.",
       "focus_areas": [
-        "Storytelling",
-        "Film & photography",
-        "Cultural documentation"
+        "Photojournalism",
+        "Documentary photography",
+        "International competition"
       ],
       "disciplines": [
-        "film-screen",
-        "new-media-digital",
-        "visual-art"
+        "visual-art",
+        "new-media-digital"
       ],
       "purpose": [
-        "project",
-        "production",
-        "research"
+        "award"
       ],
       "eligibility_type": [
         "individual"
       ],
       "org_focus": false,
       "tags": [
+        "photography",
         "documentary",
-        "narrative-change",
-        "photography"
+        "international-exchange"
       ],
       "audiences": [],
       "region": "international",
-      "how_to_apply": "Apply via the National Geographic Society Funding Portal by 1 December 2026: https://funding.nationalgeographic.org/s/fundingopportunity/119Hr000000CohcIAC/rfp-the-human-thread",
-      "url": "https://funding.nationalgeographic.org/s/fundingopportunity/119Hr000000CohcIAC/rfp-the-human-thread",
-      "date_added": "2026-11-23"
+      "how_to_apply": "Enter for free via the World Press Photo contest platform; entries close 13 January 2027 (13:00 CET). See https://www.worldpressphoto.org/contest/2027",
+      "url": "https://www.worldpressphoto.org/contest/2027",
+      "date_added": "2026-12-07"
+    },
+    {
+      "id": "mamidakis-art-prize-2027",
+      "title": "G. & A. Mamidakis Foundation Art Prize 2027",
+      "funder": "G. & A. Mamidakis Foundation",
+      "type": "award",
+      "status": "open",
+      "deadline": "2026-12-30",
+      "amount": "€15,000 prize + all production and installation costs covered",
+      "description": "An international open call inviting visual artists worldwide (including South Africa and Africa) to propose a large-scale, site-specific sculptural installation for permanent outdoor display at a designated Foundation site in Crete, Greece. The call embraces sculpture, installation, sound installation, mixed media, natural-materials construction, land art, environmental and ecological art, and related open-air practices; artistic duos are welcome. The winner receives €15,000 plus fully covered production and installation costs, works February–May 2027, and the piece is unveiled in June 2027.",
+      "eligibility": "Visual artists (and artistic duos) from anywhere in the world working in sculpture, installation, land art, environmental/ecological art and related site-specific open-air practices (South African and African artists eligible).",
+      "focus_areas": [
+        "Site-specific sculpture",
+        "Land / environmental art",
+        "Permanent outdoor commission"
+      ],
+      "disciplines": [
+        "visual-art",
+        "public-art",
+        "interdisciplinary"
+      ],
+      "purpose": [
+        "award",
+        "commission",
+        "production"
+      ],
+      "eligibility_type": [
+        "individual",
+        "collective"
+      ],
+      "org_focus": false,
+      "tags": [
+        "site-specific",
+        "spatial",
+        "public-space",
+        "experimental",
+        "international-exchange"
+      ],
+      "audiences": [
+        "vansa"
+      ],
+      "region": "international",
+      "how_to_apply": "Apply exclusively via the online form at https://gnamamidakisfoundation.org/en/vraveio-technis/ by 30 December 2026 (23:59 Greek time).",
+      "url": "https://gnamamidakisfoundation.org/en/vraveio-technis/",
+      "date_added": "2026-12-07"
     }
   ]
 }
