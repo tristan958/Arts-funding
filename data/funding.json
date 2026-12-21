@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-21",
   "sources": [
     {
       "name": "National Arts Council (NAC)",
@@ -184,6 +184,14 @@
     {
       "name": "African-European Museum Partnership (NEMO)",
       "url": "https://www.ne-mo.org/"
+    },
+    {
+      "name": "Blessing Ngobeni Art Foundation (BNAP)",
+      "url": "https://bnapfoundation.co.za/theblessingngobeniartprize/"
+    },
+    {
+      "name": "Netherlands Embassy – International Cultural Cooperation (NL–SA)",
+      "url": "https://www.netherlandsandyou.nl/web/south-africa/themes/international-cultural-cooperation"
     }
   ],
   "opportunities": [
@@ -1031,9 +1039,9 @@
       "funder": "Goethe-Institut (Africa-Europe Partnerships for Culture)",
       "type": "grant",
       "status": "open",
-      "deadline": "2026-12-15",
+      "deadline": "2027-03-15",
       "amount": "Up to €4,000 per mobility",
-      "description": "Mobility grants supporting short-term travel for individual artists and cultural professionals — both intra-African (Africa–Africa) and intercontinental (Africa–Europe) — for collaboration, research, networking and career development. Run under the EU/Goethe-Institut Africa-Europe Partnerships for Culture programme with quarterly cut-off dates (15 Mar, 15 Jun, 15 Sep, 15 Dec at 23:59 CET). The 15 September 2026 cut-off has passed; the next is 15 December 2026, and the programme runs through its final cut-off of 15 September 2027.",
+      "description": "Mobility grants supporting short-term travel for individual artists and cultural professionals — both intra-African (Africa–Africa) and intercontinental (Africa–Europe) — for collaboration, research, networking and career development. Run under the EU/Goethe-Institut Africa-Europe Partnerships for Culture programme with quarterly cut-off dates (15 Mar, 15 Jun, 15 Sep, 15 Dec at 23:59 CET). The 15 December 2026 cut-off has passed; the next is 15 March 2027, and the programme runs through its final cut-off of 15 September 2027.",
       "eligibility": "Individual artists and cultural professionals (18+) based in Sub-Saharan Africa (incl. South Africa) or the EU, working across artistic disciplines",
       "focus_areas": [
         "Mobility / travel",
@@ -1058,7 +1066,7 @@
         "vansa"
       ],
       "region": "international",
-      "how_to_apply": "Apply online via the Goethe Application Portal (GAP); next cut-off 15 December 2026. See https://www.goethe.de/prj/aep/en/cal/ssa/mga.html",
+      "how_to_apply": "Apply online via the Goethe Application Portal (GAP); next cut-off 15 March 2027. See https://www.goethe.de/prj/aep/en/cal/ssa/mga.html",
       "url": "https://www.goethe.de/prj/aep/en/cal/ssa/mga.html",
       "date_added": "2026-06-17"
     },
@@ -1391,82 +1399,6 @@
       "date_added": "2026-06-28"
     },
     {
-      "id": "sony-future-filmmaker-awards-2027",
-      "title": "Sony Future Filmmaker Awards 2027",
-      "funder": "Sony",
-      "type": "award",
-      "status": "open",
-      "deadline": "2026-12-15",
-      "amount": "Up to US$5,000 cash + Sony digital imaging equipment + Meta VR device per category winner; shortlisted artists flown to Los Angeles",
-      "description": "Free-to-enter international short-film competition across six categories — Fiction, Non-Fiction, Animation, Immersive (3D / 180° / 360°, supported by Meta), Student and Future Format (9:16 vertical). Open to filmmakers worldwide, including South Africa and the rest of Africa, amateur and professional (under-18s with guardian consent). Category winners receive a US$5,000 cash prize, Sony digital imaging equipment and a Meta VR device; shortlisted filmmakers are flown to Sony Pictures Studios in Los Angeles for an awards ceremony and industry programme. Films must have been completed between 1 January 2025 and 15 December 2026. The 2027 edition is open, closing 15 December 2026.",
-      "eligibility": "Filmmakers worldwide (incl. South Africa / Africa), amateur or professional; under-18s may enter with guardian consent. The Student category is limited to current film-course students or 2026 graduates.",
-      "focus_areas": [
-        "Short film",
-        "Immersive / XR",
-        "International competition"
-      ],
-      "disciplines": [
-        "film-screen",
-        "new-media-digital"
-      ],
-      "purpose": [
-        "award",
-        "production"
-      ],
-      "eligibility_type": [
-        "individual"
-      ],
-      "org_focus": false,
-      "tags": [
-        "documentary",
-        "immersive-xr",
-        "international-exchange"
-      ],
-      "audiences": [],
-      "region": "international",
-      "how_to_apply": "Enter for free via https://www.sonyfuturefilmmakerawards.com/competition/enter by 15 December 2026 (07:00 CST).",
-      "url": "https://www.sonyfuturefilmmakerawards.com/",
-      "date_added": "2026-11-16"
-    },
-    {
-      "id": "frankfurt-moves-residency-2027",
-      "title": "Frankfurt Moves! Residency 2027 for Emerging Performing Artists",
-      "funder": "KfW Stiftung / Frankfurt LAB",
-      "type": "residency",
-      "status": "closed",
-      "deadline": "2026-12-07",
-      "amount": "€2,750 stipend + return travel + 4 weeks' accommodation + up to €800 production support",
-      "description": "A hybrid residency for professional emerging performing artists trained in Africa, Asia, Latin America or the WANA region (South African artists eligible). It comprises four weeks in Frankfurt am Main (26 July–22 August 2027) followed by a month of research in the artist's country of residence or remotely (23 August–19 September 2027). Provides a €2,750 gross stipend per person, round-trip travel and four weeks' accommodation for 1–2 people, up to €800 for artistic work, plus rehearsal space, professional documentation, a work-in-progress presentation and dramaturgical/technical support. Solo artists or teams of up to two may apply.",
-      "eligibility": "Professional emerging performing artists (solo or teams of two) trained in Africa, Asia, Latin America or the WANA region; priority to those living and working in these regions.",
-      "focus_areas": [
-        "Performing arts residency",
-        "Germany",
-        "Global South exchange"
-      ],
-      "disciplines": [
-        "performing-arts",
-        "interdisciplinary"
-      ],
-      "purpose": [
-        "residency",
-        "mobility",
-        "research"
-      ],
-      "eligibility_type": [
-        "individual",
-        "collective"
-      ],
-      "org_focus": false,
-      "tags": [
-        "international-exchange"
-      ],
-      "audiences": [],
-      "region": "international",
-      "how_to_apply": "Apply via Frankfurt LAB at https://frankfurt-lab.de/en/frankfurt-moves-stipend-for-international-performing-artists/ by 7 December 2026.",
-      "url": "https://frankfurt-lab.de/en/frankfurt-moves-stipend-for-international-performing-artists/",
-      "date_added": "2026-11-16"
-    },
-    {
       "id": "alternativa-film-festival-2027",
       "title": "Alternativa Film Festival 2027 – Open Call (expanded to Africa)",
       "funder": "Alternativa Film Festival",
@@ -1583,6 +1515,81 @@
       "how_to_apply": "Apply exclusively via the online form at https://gnamamidakisfoundation.org/en/vraveio-technis/ by 30 December 2026 (23:59 Greek time).",
       "url": "https://gnamamidakisfoundation.org/en/vraveio-technis/",
       "date_added": "2026-12-07"
+    },
+    {
+      "id": "blessing-ngobeni-art-prize-2027",
+      "title": "Blessing Ngobeni Art Prize 2027",
+      "funder": "Blessing Ngobeni Art Foundation (BNAP)",
+      "type": "award",
+      "status": "open",
+      "deadline": "2027-01-24",
+      "amount": "3-month funded residency + materials & living stipend + fully funded solo exhibition at Everard Read (winner); finalist group show at the JSE",
+      "description": "An open call for the Blessing Ngobeni Art Prize, a prize and residency for emerging visual artists founded by artist Blessing Ngobeni. Shortlisted finalists receive portfolio reviews and a group exhibition at the Johannesburg Stock Exchange; the winner receives a three-month artist residency with a materials and living stipend and a fully funded solo exhibition at Everard Read Gallery, with finalists also showcased at a leading art fair. The 2027 edition, themed “The future belongs to those who create it”, is open and closes 24 January 2027.",
+      "eligibility": "Visual artists under 35 who are based in South Africa for the duration of the residency, not represented by a gallery or manager, and who have never held a solo exhibition (academic solo shows excepted). International artists may apply but must cover their own visa and return flights.",
+      "focus_areas": [
+        "Emerging visual artists",
+        "Residency + exhibition",
+        "Mentorship & portfolio review"
+      ],
+      "disciplines": [
+        "visual-art"
+      ],
+      "purpose": [
+        "award",
+        "residency"
+      ],
+      "eligibility_type": [
+        "individual"
+      ],
+      "org_focus": false,
+      "tags": [
+        "youth",
+        "experimental"
+      ],
+      "audiences": [
+        "vansa"
+      ],
+      "region": "national",
+      "how_to_apply": "Submit a single PDF (artist CV, ID/passport, artist statement and bio, exhibition proposal with budget and timeline, a portfolio of up to 10 recent works, and a short motivation) via the official prize page. Applications close 24 January 2027 (00:00 SAST).",
+      "url": "https://bnapfoundation.co.za/theblessingngobeniartprize/",
+      "date_added": "2026-12-21"
+    },
+    {
+      "id": "netherlands-sa-cultural-cooperation-2027",
+      "title": "International Cultural Cooperation Fund (Netherlands–South Africa)",
+      "funder": "Embassy of the Kingdom of the Netherlands in South Africa",
+      "type": "grant",
+      "status": "open",
+      "deadline": "2027-01-20",
+      "amount": "No fixed maximum (typical: €2,000–€4,000 travel; €8,000–€12,000 medium projects; larger grants from €20,000); Dutch contribution capped at 50% of project costs",
+      "description": "Supports cultural cooperation projects that take place in South Africa and involve both a South African and a Dutch partner (or a South African partner with a strong link to the Netherlands through shared historical legacy). All artistic disciplines and multidisciplinary projects are eligible; purely commercial activities and amateur arts are excluded. The current call is open with a deadline of 20 January 2027, for projects starting between 1 March 2027 and 28 February 2028.",
+      "eligibility": "Professional arts and culture organisations (legal entities) in established South African–Dutch partnerships. Projects must take place in South Africa and have a set start and end date; ongoing programmes and purely commercial or amateur activities are not funded.",
+      "focus_areas": [
+        "Netherlands–SA cooperation",
+        "All disciplines",
+        "International collaboration"
+      ],
+      "disciplines": [
+        "all-disciplines"
+      ],
+      "purpose": [
+        "project",
+        "mobility"
+      ],
+      "eligibility_type": [
+        "organisation"
+      ],
+      "org_focus": true,
+      "tags": [
+        "international-exchange"
+      ],
+      "audiences": [
+        "vansa"
+      ],
+      "region": "international",
+      "how_to_apply": "Download and complete the International Cultural Focus Countries application form from the embassy page and submit by 20 January 2027; direct project questions to the cultural desk before 14 January 2027.",
+      "url": "https://www.netherlandsandyou.nl/web/south-africa/themes/international-cultural-cooperation",
+      "date_added": "2026-12-21"
     }
   ]
 }
